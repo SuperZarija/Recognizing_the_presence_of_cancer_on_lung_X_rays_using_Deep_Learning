@@ -2,9 +2,7 @@
 
 Binary classification of chest X-ray images (**cancer / no cancer**) with a lightweight convolutional neural network built and trained from scratch in PyTorch.
 
-**Team project:** Aleksandra Zarija, Teodora Jezdimirović · Medical Image Analysis course, Faculty of Technical Sciences, University of Novi Sad
-📄 [Project presentation (in Serbian)](Prepoznavanje%20prisustva%20raka%20na%20rendgenskim%20snimcima%20pluca%20-%20prezentacija.pdf)
-📓 [Notebook](Recognizing%20the%20presence%20of%20cancer%20on%20lung%20X-rays.ipynb)
+**Team project:** Aleksandra Zarija, Teodora Jezdimirović (Medical Image Analysis course, Faculty of Technical Sciences, University of Novi Sad)
 
 ## Dataset
 - **6,652** chest X-ray images with XML metadata (labels)
@@ -40,8 +38,16 @@ Confusion matrix:
 
 For comparison, the reference model ([Pillai, 2022](https://doi.org/10.4236/jilsa.2022.144004)) reports 85% accuracy with about 19× more parameters, on a different multi-label task.
 
+## Repository structure
+| File | Description |
+|---|---|
+| `Recognizing the presence of cancer on lung X-rays.ipynb` | Full pipeline: data cleaning, dataset and sampler, augmentation, CNN model, training, evaluation (accuracy, per-class accuracy, confusion matrix, ROC curve) and single-image inference |
+| `Prepoznavanje prisustva raka na rendgenskim snimcima pluca - prezentacija.pdf` | Project presentation (Serbian) |
+
+*The dataset is not included in the repository.*
+
 ## Technologies
-Python · PyTorch · torchvision · OpenCV · NumPy · scikit-learn · matplotlib · Google Colab
+Python, PyTorch, torchvision, OpenCV, NumPy, scikit-learn, matplotlib, Google Colab
 
 ## Reference
 Pillai, A. S. (2022). *Multi-Label Chest X-Ray Classification via Deep Learning.* Journal of Intelligent Learning Systems and Applications, 14, 43–56.
