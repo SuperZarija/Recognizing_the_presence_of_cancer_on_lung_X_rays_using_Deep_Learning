@@ -2,7 +2,7 @@
 
 Binary classification of chest X-ray images (**cancer / no cancer**) with a lightweight convolutional neural network built and trained from scratch in PyTorch.
 
-**Team project:** Aleksandra Zarija, Teodora Jezdimirović (Medical Image Analysis course, Faculty of Technical Sciences, University of Novi Sad)
+**Team project:** Aleksandra Zarija, Teodora Jezdimirović · Medical Image Analysis course, Faculty of Technical Sciences, University of Novi Sad
 
 ## Dataset
 - **6,652** chest X-ray images with XML metadata (labels)
@@ -47,7 +47,7 @@ For comparison, the reference model ([Pillai, 2022](https://doi.org/10.4236/jils
 *The dataset is not included in the repository.*
 
 ## Technologies
-Python, PyTorch, torchvision, OpenCV, NumPy, scikit-learn, matplotlib, Google Colab
+Python · PyTorch · torchvision · OpenCV · NumPy · scikit-learn · matplotlib · Google Colab
 
 ## Reference
 Pillai, A. S. (2022). *Multi-Label Chest X-Ray Classification via Deep Learning.* Journal of Intelligent Learning Systems and Applications, 14, 43–56.
